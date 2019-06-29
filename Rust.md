@@ -9,3 +9,5 @@
 > **Rust Crash Course | Rustlang** - https://youtu.be/zF34dRivLOw
 
 > **Introdução a RUST** - https://www.youtube.com/watch?v=KNmlyjg9-DA
+
+> **Intro to RUST(playlist)** - https://www.youtube.com/playlist?list=PLJbE2Yu2zumDF6BX6_RdPisRVHgzV02NW
