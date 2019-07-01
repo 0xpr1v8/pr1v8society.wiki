@@ -1,5 +1,7 @@
 ##### Texts
 
+  > **IPFS Doc** - [https://docs.ipfs.io/](https://docs.ipfs.io/)
+
   > **Understanding the IPFS White Paper part 1** - [https://decentralized.blog/understanding-the-ipfs-white-paper-part-1.html](https://decentralized.blog/understanding-the-ipfs-white-paper-part-1.html)
 
 
