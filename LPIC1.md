@@ -2,7 +2,25 @@
 
   ###### 101.1 Gerenciando as configurações de Hardware
 
-   * **/sys**: Armazena informações de dispositivos
+## **/sys ou sysfs**:
+
+**O que é:**
+Comumente este diretório ou sistema de arquivo ram-based pode ser chamado como o "controle do sistema", é aqui que através de syscalls você consegue manipular as chamadas diretas ao kernel, alguns arquivos são só para leitura(read-only) mas há também a possibilidade de escrita, vale ressaltar que aqui controlamos/visualizamos:
+
+    1. Dispositivos de Armazenamento
+    2. Bluetooth
+    3. Framebuffer
+    4. Núcleos do Processador
+    5. Dispositivos de Internet
+
+Então generalizando o "diretório", ele gerencia as informações de dispositivos conectados ao seu computador.
+
+**Usando o sysfs**
+Esse diretório passa a existir quando na configuração do Kernel a variável CONFIG_SYSFS é ativada, você pode fazer o uso através de: ```$mount -t sysfs sysfs /sys```. Lembre-se que se estiver lendo isso direto do seu pc esse diretório e funcionalidade obviamente já estão ativas.
+
+**Criação do Diretório**
+   Para entender como o sysfs funciona temos que ter conhecimento de como a infraestrutura Kobjects funciona, mas explicar sobre isso faria com que o post ficasse complexo demais, então para os curiosos de plantão se quiser pesquisar sobre _#diy_. Obs: adicionaremos uma explicação mais depurada em atualizações futuras.
+
    * **/proc**: Processos ativos e recursos de hardware
    * **/dev**: Contém arquivos que identificam os dispositivos de armazenamento, o mecanismo Udev usa um daemon chamado udevd, ele cria e remove dispositivos quando o hardware é adicionado ou removido do computador. Existe também o HAL, que é uma abstração de hardware para descobrir e configurar o mesmo.
    * **modprobe**: Você pode carregar qualquer módulo que foi compilado e instalado em seu kernel, lembre-se que para isso você deve estar com o usuário root.
