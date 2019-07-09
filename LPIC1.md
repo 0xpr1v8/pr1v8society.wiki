@@ -21,7 +21,10 @@ Esse diretório passa a existir quando na configuração do Kernel a variável C
 **Criação do Diretório**
    Para entender como o sysfs funciona temos que ter conhecimento de como a infraestrutura Kobjects funciona, mas explicar sobre isso faria com que o post ficasse complexo demais, então para os curiosos de plantão se quiser pesquisar sobre _#diy_. Obs: adicionaremos uma explicação mais depurada em atualizações futuras.
 
-   * **/proc**: Processos ativos e recursos de hardware
+## **/proc ou procfs**
+**O que é:**
+Aqui se trata de mais um VFS(sigla em inglês que significa Sistema de Arquivo Virtual), ele guarda informações sobre os processos do sistema desde o seu boot. Execute um ```$ls /proc``` para se familirizar com os arquivos contido nesse VFS, repare que há pastas nomeadas com números, cada número representa um PID(Identificação do Processo, isso será explicado em algum outro momento), os comando como o lsmod, lspci e derivados fazem algo similar a: ```$cat /proc/modules``` ou ```$cat /proc/pci```. É óbivo que as ferramentas lspci e outras demais tem uma média de 1K de linhas de código ou até mais, porém exemplificando a sua aplicação de maneira genérica eles inspecionam o diretório /proc.
+
    * **/dev**: Contém arquivos que identificam os dispositivos de armazenamento, o mecanismo Udev usa um daemon chamado udevd, ele cria e remove dispositivos quando o hardware é adicionado ou removido do computador. Existe também o HAL, que é uma abstração de hardware para descobrir e configurar o mesmo.
    * **modprobe**: Você pode carregar qualquer módulo que foi compilado e instalado em seu kernel, lembre-se que para isso você deve estar com o usuário root.
    * **lsmod**: Usado para ver os módulos que estão carregados no kernel em execução do seu sistema, se você quiser depurar informações sobre um determinado módulo utilize ```modinfo -d <nome_do_módulo>```. Nem todos os módulos contém descrições mas caso tenha e você queira saber qual objeto que representa o módulo utilize o argumento -n.
