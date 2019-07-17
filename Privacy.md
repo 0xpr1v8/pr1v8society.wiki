@@ -9,3 +9,9 @@
   > *Criando senhas fortes* - [https://ssd.eff.org/pt-br/module/criando-senhas-fortes](https://ssd.eff.org/pt-br/module/criando-senhas-fortes)
 
   > *Mantendo seus dados seguros* - [https://ssd.eff.org/pt-br/module/mantendo-seus-dados-seguros](https://ssd.eff.org/pt-br/module/mantendo-seus-dados-seguros)
+
+----
+
+##### Proteja-se
+
+  > *Por que Meta-dados são importantes* - [https://ssd.eff.org/pt-br/module/por-que-meta-dados-s%C3%A3o-importantes](https://ssd.eff.org/pt-br/module/por-que-meta-dados-s%C3%A3o-importantes) 
