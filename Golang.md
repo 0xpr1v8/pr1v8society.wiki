@@ -18,6 +18,12 @@
 
 ----
 
+#### Books
+
+  > **Programming in Go: Creating Applications for the 21st Century** - [https://t.me/cyfiles/1722](https://t.me/cyfiles/1722) 
+
+
+----
 ##### Videos
 
   > **Go Talks** - [https://www.dotconferences.com/talks](https://www.dotconferences.com/talks)
