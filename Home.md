@@ -43,8 +43,9 @@ _some compiled data about programming, hacking, cryptography, privacy, etc._
 | IPFS       | [Wiki.IPFS](https://github.com/0xpr1v8/pr1v8society/wiki/IPFS) | en |
 
 -----
+-----
 
-###### Texts
+#### Texts
 
 | Title      |  Link      |  Languages |
 |:-----------|:------------|:------------|
