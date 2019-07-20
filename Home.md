@@ -41,3 +41,14 @@ _some compiled data about programming, hacking, cryptography, privacy, etc._
 | Title      |  Link      |  Languages |
 |:-----------|:------------|:------------|
 | IPFS       | [Wiki.IPFS](https://github.com/0xpr1v8/pr1v8society/wiki/IPFS) | en |
+
+-----
+
+###### Texts
+
+| Title      |  Link      |  Languages |
+|:-----------|:------------|:------------|
+| HowTo Setup Tor HiddenService with Docker | [HiddenService + Docker](https://github.com/Cyberpunkrs/pixies/blob/master/1/howto_setup-tor-hiddenservice-using-docker.md) | en |
+| Brincando com Empire Powershell | [Empire Powershell básico](https://github.com/Cyberpunkrs/pixies/blob/master/0/EmpirePS_and_c%26cRedirector.pdf) | pt-br |
+| The Gentleperson Guide To Forum Spies | [Guide to Forum Spy](https://github.com/Cyberpunkrs/pixies/blob/master/1/The_Gentleperson_Guide_To_Forum_Spies.md) | en |
+| Mysql Injection intro | [MysqlInjection Intro](https://github.com/Cyberpunkrs/pixies/blob/master/1/complete_MysqlInjection_intro.md) | en |
