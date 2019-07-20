@@ -30,6 +30,7 @@ _some compiled data about programming, hacking, cryptography, privacy, etc._
 
 | Title      |  Link      |  Languages |
 |:-----------|:------------|:------------|
+| Cryptography  | [Wiki.Cryptography](https://github.com/0xpr1v8/pr1v8society/wiki/Cryptography) | en, pt-br |
 | Digital Coins | [Wiki.DigitalCoins](https://github.com/0xpr1v8/pr1v8society/wiki/Digital-Coin) | en |
 | Privacy       | [Wiki.Privacy](https://github.com/0xpr1v8/pr1v8society/wiki/Privacy) | en, pt-br |
 
