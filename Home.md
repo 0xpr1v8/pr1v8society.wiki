@@ -15,6 +15,7 @@ _some compiled data about programming, hacking, cryptography, privacy, etc._
 | BackEnd    | [Wiki.Backend](https://github.com/0xpr1v8/pr1v8society/wiki/Backend) | en, pt-br |
 | Front End  | [Wiki.Frontend](https://github.com/0xpr1v8/pr1v8society/wiki/Front-End) | en, pt-br |
 | Perl       | [Wiki.Perl](https://github.com/0xpr1v8/pr1v8society/wiki/Perl) | en |
+| Python     | [Wiki.Python](https://github.com/0xpr1v8/pr1v8society/wiki/Python) | en, pt-br |
 
 ----
 
