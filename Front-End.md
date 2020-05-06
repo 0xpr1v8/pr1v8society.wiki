@@ -12,7 +12,7 @@
 
   > **Javascript**
    - **w3schools** -> [https://www.w3schools.com/js/default.asp](https://www.w3schools.com/js/default.asp)
-   - **Learn JavaScript** - Full Course for Beginners - [https://www.youtube.com/watch?v=PkZNo7MFNFg](https://www.youtube.com/watch?v=PkZNo7MFNFg)
+   - **Learn JavaScript - Full Course for Beginners** - [https://www.youtube.com/watch?v=PkZNo7MFNFg](https://www.youtube.com/watch?v=PkZNo7MFNFg)
 
 
   > **Css Frameworks**
