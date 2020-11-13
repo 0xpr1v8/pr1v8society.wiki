@@ -6,7 +6,7 @@ _some compiled data about programming, hacking, cryptography, privacy, etc._
 
 #### Table of Contents
 
-###### Programming
+###### Development
 
 | Title      |  Link      |  Languages |
 |:-----------|:------------|:------------|
@@ -16,6 +16,7 @@ _some compiled data about programming, hacking, cryptography, privacy, etc._
 | Front End  | [Wiki.Frontend](https://github.com/0xpr1v8/pr1v8society/wiki/Front-End) | en, pt-br |
 | Perl       | [Wiki.Perl](https://github.com/0xpr1v8/pr1v8society/wiki/Perl) | en |
 | Python     | [Wiki.Python](https://github.com/0xpr1v8/pr1v8society/wiki/Python) | en, pt-br |
+| QA         | [Wiki.QA](https://github.com/0xpr1v8/pr1v8society/wiki/QA) | pt-br |
 
 ----
 
@@ -23,6 +24,7 @@ _some compiled data about programming, hacking, cryptography, privacy, etc._
 
 | Title      |  Link      |  Languages |
 |:-----------|:------------|:------------|
+| Linux      | [Wiki.Linux](https://github.com/0xpr1v8/pr1v8society/wiki/Linux) | pt-br |
 | Linux LPIC1 | [Wiki.LPIC1](https://github.com/0xpr1v8/pr1v8society/wiki/LPIC1) | pt-br |
 
 ----
@@ -31,6 +33,7 @@ _some compiled data about programming, hacking, cryptography, privacy, etc._
 
 | Title      |  Link      |  Languages |
 |:-----------|:------------|:------------|
+| Cyberpunk     | [Wiki.Cyberpunk](https://github.com/0xpr1v8/pr1v8society/wiki/Cyberpunk) | - |
 | Cryptography  | [Wiki.Cryptography](https://github.com/0xpr1v8/pr1v8society/wiki/Cryptography) | en, pt-br |
 | Digital Coins | [Wiki.DigitalCoins](https://github.com/0xpr1v8/pr1v8society/wiki/Digital-Coin) | en |
 | Privacy       | [Wiki.Privacy](https://github.com/0xpr1v8/pr1v8society/wiki/Privacy) | en, pt-br |
